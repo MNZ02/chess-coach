@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chess coach</title>
+<meta name="claude:search" content="A personal chess training app built around one player's own games. It reviews every game with engine-marked mistakes, drills an opening repertoire line by line, serves puzzles made from the player's own mistakes with spaced repetition, and teaches endgames by playing them out against Stockfish. Includes free play from any position and an ask-the-coach button. Like a chess trainer, game review and opening drill tool in one.">
+<meta name="theme-color" content="#3b2a1e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Chess coach">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#today">Chess coach</a>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#today">Today</a><a href="#review">Review<span class="wide"> games</span></a><a href="#openings">Openings</a><a href="#tactics">Puzzles</a><a href="#endgames">Endgames</a>
+  </nav>
+</header>
+<p id="loading" class="loading">Loading your games…</p>
+<main>
+  <section id="v-today" class="view" hidden></section>
+  <section id="v-review" class="view" hidden></section>
+  <section id="v-openings" class="view" hidden></section>
+  <section id="v-tactics" class="view" hidden></section>
+  <section id="v-endgames" class="view" hidden></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
