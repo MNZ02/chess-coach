@@ -17,7 +17,7 @@ a{color:inherit}p{margin:8px 0 0}
 .top{position:sticky;top:0;z-index:20;background:var(--band);color:var(--bandink);display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:calc(8px + env(safe-area-inset-top)) max(4vw,16px) 8px}
 .brand{font:700 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;padding:8px 0}
 .top nav{display:flex;gap:4px}
-.top nav a{flex:none;text-decoration:none;padding:10px 14px;border-radius:8px;min-height:44px;display:flex;align-items:center;font-weight:600;color:#d9cbbd}
+.top nav a{flex:none;white-space:pre;text-decoration:none;padding:10px 14px;border-radius:8px;min-height:44px;display:flex;align-items:center;font-weight:600;color:#d9cbbd}
 .top nav a[aria-current=page]{background:var(--lt);color:#1d1712}
 .top nav a:focus-visible{outline:3px solid var(--blu);outline-offset:2px}
 .loading{padding:40px max(4vw,16px);font-size:18px}
